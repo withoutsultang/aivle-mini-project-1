@@ -32,3 +32,5 @@ python scripts/verify_har_eda.py --data-dir data/har --output results/har_eda_cu
 저장소 정리 시 추가한 Random Forest 기준 모델 실행 도구입니다. 2026-10-28 검증 데이터1,177건에서 정확도97.96%를 기록했습니다. 팀의 단계별 DNN 테스트와는 별도의 실험입니다.
 
 데이터·모델 파일은 Git 추적에서 제외합니다. `requirements.txt`와 `requirements-dl.txt`는 실행용 의존성 목록입니다. 원본 교육 환경의 버전을 고정한 파일은 아닙니다.
+
+학습 전에 `python scripts/verify_har_eda.py --data-dir data/har --check-input`으로 입력을 읽기 전용 검사할 수 있습니다. UTF-8 CSV의 필수 열, 열 이름·행 너비, 빈 값, 센서 특성의 유한한 숫자를 확인합니다. CI의 축소 합성 예제도 사용할 수 있도록 특성 수를 561개로 고정하지 않습니다. 성공 시 행·센서 열 수를 표시하고 오류 시 종료 코드 1을 반환합니다.

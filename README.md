@@ -37,3 +37,7 @@ jupyter lab
 ```
 
 데이터 배치는 [데이터 준비 안내](docs/DATA.md)를 참고하세요. 각 프로젝트 폴더에 분석·모델링 노트북을 구성했습니다. 데이터 및 학습 모델 파일은 별도로 준비합니다.
+
+## HAR 입력 사전 검사
+
+`python scripts/verify_har_eda.py --data-dir <데이터_폴더> --check-input`으로 학습 전에 열 구성과 센서 숫자를 검사합니다. 입력 형식은 [데이터 안내](docs/DATA.md)를 참고하세요.
